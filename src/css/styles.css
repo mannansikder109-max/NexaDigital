@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Design tokens — source of truth: /tokens.json (project root)
+ * These CSS variables mirror tokens.json and are also injected at
+ * runtime by app.js:applyTokens(). Tailwind theme values are wired
+ * from the same file in tailwind.config.js. Do not hardcode values
+ * that exist in tokens.json.
+ */
+:root {
+  /* tokens.json > colors */
+  --color-action: #0056D2;
+  --color-bg: #FFFFFF;
+  --color-surface: #F8F9FA;
+  --color-text: #1A1A1A;
+  --color-muted: #5F6368;
+  --color-border: #E0E0E0;
+  --color-success: #1E7E34;
+  --color-error: #C62828;
+
+  /* tokens.json > themes.default (aliases) */
+  --accent: #0056D2;
+  --bg: #FFFFFF;
+  --text: #1A1A1A;
+
+  /* tokens.json > radii */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-full: 999px;
+
+  /* tokens.json > shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+
+  /* tokens.json > motion / focus / z-index */
+  --motion-fast: 150ms ease-in-out;
+  --motion-normal: 300ms ease-in-out;
+  --motion-slow: 500ms ease-in-out;
+  --focus-ring: 0 0 0 3px rgba(0, 86, 210, 0.3);
+  --z-base: 0;
+  --z-docked: 10;
+  --z-modal: 100;
+
+  /* tokens.json > fontStack */
+  --font-en: "Inter", system-ui, -apple-system, sans-serif;
+  --font-ar: "Noto Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+
+  /* tokens.json > breakpoints (reference; real breakpoints live in tailwind.config.js) */
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+}
+
+[data-theme="ramadan"] {
+  --accent: #8A6508;
+  --bg: #FDFBF7;
+}
+
+/* ---------- Base (logical properties => RTL-safe) ---------- */
+body {
+  font-family: var(--font-en);
+  color: var(--text);
+  background: var(--bg);
+  margin: 0;
+  text-align: start;
+  transition: background var(--motion-normal), color var(--motion-normal);
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+/* ---------- RTL / bidirectional layout ---------- */
+/* Direction and language are toggled together by app.js
+   (document.documentElement.dir / .lang / [data-lang]). */
+[dir="rtl"] {
+  font-family: var(--font-ar);
+  text-align: right;
+}
+
+[dir="ltr"] {
+  text-align: left;
+}
+
+/* Logical inline spacing flips automatically in RTL */
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+  padding-block: 12px;
+  padding-inline: 24px;
+  border-radius: var(--radius-md);
+  display: inline-block;
+  transition: background var(--motion-fast);
+}
+
+.btn-secondary {
+  padding-block: 12px;
+  padding-inline: 24px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  display: inline-block;
+}
+
+.skip-link {
+  position: absolute;
+  inset-inline-start: 1rem;
+  top: -100%;
+  z-index: var(--z-modal);
+  background: var(--accent);
+  color: #fff;
+  padding-inline: 1rem;
+  padding-block: 0.5rem;
+  border-radius: var(--radius-sm);
+}
+.skip-link:focus { top: 0.5rem; }
+
+/* Icons/chevrons that imply direction mirror in RTL */
+[dir="rtl"] .icon-directional { transform: scaleX(-1); }
+
+/* ---------- Sticky CTA (token breakpoint: sm = 640px) ---------- */
+#sticky-cta {
+  position: fixed;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: var(--z-docked);
+  width: 100%;
+  display: none;
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  padding-block: 0.75rem;
+  padding-inline: 1rem;
+  box-shadow: var(--shadow-md);
+}
+@media (max-width: 640px) {
+  #sticky-cta { display: block; }
+}
