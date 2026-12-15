@@ -1,0 +1,10 @@
+node_modules/
+
+# Temporary build artifacts / logs
+*.log
+*.tmp
+*.temp
+.cache/
+coverage/
+dist/
+.DS_Store
