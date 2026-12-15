@@ -1,0 +1,12 @@
+:root {
+  --color-action: #0056D2; --color-bg: #FFFFFF; --color-text: #1A1A1A;
+  --accent: var(--color-action); --bg: var(--color-bg); --text: var(--color-text);
+  --font-en: "Inter", system-ui, -apple-system, sans-serif;
+  --font-ar: "Noto Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+}
+[data-theme="ramadan"] { --accent: #8A6508; --bg: #FDFBF7; }
+body { font-family: var(--font-en); color: var(--text); background: var(--bg); margin: 0; }
+[dir="rtl"] { font-family: var(--font-ar); text-align: right; }
+.btn-primary { background: var(--accent); color: white; padding: 12px 24px; border-radius: 8px; }
+#sticky-cta { position: fixed; bottom: 0; width: 100%; display: none; }
+@media (max-width: 640px) { #sticky-cta { display: block; } }

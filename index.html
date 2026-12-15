@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NexaDigital: Premium digital growth agency for Dubai SMBs. High-conversion websites & SEO.">
+    <link rel="canonical" href="{{SITE_URL}}">
+    <link rel="alternate" hreflang="en" href="{{SITE_URL}}/en">
+    <link rel="alternate" hreflang="ar" href="{{SITE_URL}}/ar">
+    <link rel="alternate" hreflang="x-default" href="{{SITE_URL}}/en">
+    <title>NexaDigital | Growth Agency Dubai</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"LocalBusiness","name":"NexaDigital","url":"{{SITE_URL}}","telephone":"{{PHONE}}","address":{"addressLocality":"Dubai","addressCountry":"AE"},"priceRange":"AED","areaServed":"Dubai"}
+    </script>
+</head>
+<body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <header>
+        <div class="logo">NexaDigital</div>
+        <nav>
+            <a href="#features">Features</a>
+            <button id="lang-toggle" aria-label="Toggle Language" aria-pressed="false">AR/EN</button>
+        </nav>
+    </header>
+    <main id="main">
+        <section id="hero">
+            <h1 data-en="More qualified leads for Dubai SMBs" data-ar="مزيد من العملاء المحتملين لشركات دبي الصغيرة والمتوسطة">More qualified leads for Dubai SMBs</h1>
+            <a href="{{WA_LINK}}" class="btn-primary">Chat on WhatsApp</a>
+            <a href="#contact" class="btn-secondary">Book a call</a>
+        </section>
+        <section id="social-proof">
+            <p data-en="Trusted by {{CLIENT_COUNT}}+ businesses." data-ar="موثوق بها من قبل أكثر من {{CLIENT_COUNT}} شركة.">Trusted by {{CLIENT_COUNT}}+ businesses.</p>
+        </section>
+        <section id="problem">
+            <p data-en="Tired of paying high retainers for reports that don't translate into revenue?" data-ar="هل سئمت من دفع رسوم شهرية باهظة مقابل تقارير لا تترجم إلى أرباح؟">Tired of paying high retainers for reports that don't translate into revenue?</p>
+        </section>
+        <section id="features">
+            <div data-en="Local SEO" data-ar="السيو المحلي">Local SEO</div>
+            <p data-en="Dashboard showing keyword rank trends" data-ar="لوحة تحكم تظهر اتجاهات تصنيف الكلمات">Dashboard showing keyword rank trends</p>
+            <div data-en="Lead Landing Pages" data-ar="صفحات هبوط">Lead Landing Pages</div>
+            <p data-en="Clean mobile UI mockup" data-ar="واجهة موبايل نظيفة">Clean mobile UI mockup</p>
+            <div data-en="ROI-Focused Paid Ads" data-ar="إعلانات تركز على العائد الاستثماري">ROI-Focused Paid Ads</div>
+            <p data-en="Ad performance chart" data-ar="مخطط أداء الحملات">Ad performance chart</p>
+        </section>
+        <section id="benefits">
+            <table>
+                <tr><td>Before</td><td>After</td></tr>
+                <tr><td data-en="Guessing leads" data-ar="تخمين العملاء">Guessing leads</td><td data-en="{{CONVERSION_LIFT}} higher conversion" data-ar="تحويل أعلى بنسبة {{CONVERSION_LIFT}}">{{CONVERSION_LIFT}} higher conversion</td></tr>
+            </table>
+        </section>
+        <section id="testimonials">
+            <blockquote>{{TESTIMONIAL_1}} - {{COMPANY_NAME_1}}, {{AREA_1}}</blockquote>
+            <blockquote>{{TESTIMONIAL_2}} - {{COMPANY_NAME_2}}, {{AREA_2}}</blockquote>
+        </section>
+        <section id="faq">
+            <details><summary>Is NexaDigital licensed?</summary><p>Yes, DED-licensed under {{DED_LICENSE}}.</p></details>
+            <details><summary>Response speed?</summary><p>Average {{WA_RESPONSE_TIME}} response.</p></details>
+            <details><summary>Data privacy?</summary><p>We use {{SECURITY_CLAIM}}.</p></details>
+        </section>
+        <section id="contact">
+            <form id="contact-form">
+                <input type="hidden" name="honeypot">
+                <div class="g-recaptcha" data-sitekey="placeholder"></div>
+                <input type="checkbox" required> <label>I agree to the <a href="/privacy">Privacy Policy</a> and UAE PDPL.</label>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+    <div id="cookie-banner">Accept cookies? <button>Accept</button></div>
+    <div id="sticky-cta"><a href="{{WA_LINK}}">WhatsApp</a></div>
+    <footer>
+        <p>{{PHONE}} | {{DED_LICENSE}} | <a href="/privacy">Privacy Policy</a></p>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>

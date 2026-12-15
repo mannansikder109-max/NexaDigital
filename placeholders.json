@@ -1,0 +1,21 @@
+{
+  "note": "example_value is illustrative only and MUST NOT be rendered in production",
+  "tokens": [
+    {"token": "PHONE", "where": ["Hero", "Final CTA", "Footer", "Form"], "supplied": "Client", "risk": "High", "value": null, "rule": "never_render_until_client_supplied"},
+    {"token": "WA_LINK", "where": ["Hero CTA", "Sticky Bar", "Floating Button", "Final CTA"], "supplied": "Dev", "risk": "High", "value": null, "derivation": "derive_at_build_time_from_PHONE_strip_non_digits", "rule": "never_render_until_client_supplied"},
+    {"token": "DED_LICENSE", "where": ["FAQ", "Footer"], "supplied": "Client", "risk": "High", "value": null, "rule": "never_render_until_client_supplied"},
+    {"token": "CLIENT_COUNT", "where": ["SocialProof"], "supplied": "Client", "risk": "Low", "value": null, "rule": "never_render_until_client_supplied"},
+    {"token": "PRICE_TIER_1", "where": ["Pricing", "Final CTA"], "supplied": "Client", "risk": "Med", "value": null, "rule": "never_render_until_client_supplied"},
+    {"token": "PRICE_TIER_2", "where": ["Pricing", "Final CTA"], "supplied": "Client", "risk": "Med", "value": null, "rule": "never_render_until_client_supplied"},
+    {"token": "TESTIMONIAL_1", "where": ["Testimonials"], "supplied": "Client", "risk": "Low", "value": null, "rule": "never_render_until_client_supplied"},
+    {"token": "TESTIMONIAL_2", "where": ["Testimonials"], "supplied": "Client", "risk": "Low", "value": null, "rule": "never_render_until_client_supplied"},
+    {"token": "COMPANY_NAME_1", "where": ["Testimonials"], "supplied": "Client", "risk": "Low", "value": null, "rule": "never_render_until_client_supplied"},
+    {"token": "COMPANY_NAME_2", "where": ["Testimonials"], "supplied": "Client", "risk": "Low", "value": null, "rule": "never_render_until_client_supplied"},
+    {"token": "AREA_1", "where": ["Testimonials"], "supplied": "Client", "risk": "Low", "value": null, "rule": "never_render_until_client_supplied"},
+    {"token": "AREA_2", "where": ["Testimonials"], "supplied": "Client", "risk": "Low", "value": null, "rule": "never_render_until_client_supplied"},
+    {"token": "WA_RESPONSE_TIME", "where": ["FAQ"], "supplied": "Dev", "risk": "Med", "value": null, "rule": "never_render_until_client_supplied"},
+    {"token": "SECURITY_CLAIM", "where": ["FAQ"], "supplied": "Dev", "risk": "Med", "value": null, "rule": "never_render_until_client_supplied"},
+    {"token": "CONVERSION_LIFT", "where": ["Benefits"], "supplied": "Dev", "risk": "Med", "value": null, "rule": "never_render_until_client_supplied"},
+    {"token": "GOOGLE_RATING", "where": ["SocialProof"], "supplied": "Client", "risk": "Low", "value": null, "rule": "never_render_until_client_supplied"}
+  ]
+}
